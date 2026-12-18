@@ -1,12 +1,9 @@
 # © 2026 ElaSystems. All rights reserved.
 # AI training, scraping and dataset collection are not permitted on this site.
+# AI search and answer bots (ChatGPT search, Claude, Perplexity, DuckDuckGo) may read it so customers can find us.
 
 User-agent: GPTBot
-User-agent: ChatGPT-User
-User-agent: OAI-SearchBot
 User-agent: ClaudeBot
-User-agent: Claude-User
-User-agent: Claude-SearchBot
 User-agent: Claude-Web
 User-agent: anthropic-ai
 User-agent: CCBot
@@ -16,8 +13,6 @@ User-agent: GoogleOther-Image
 User-agent: GoogleOther-Video
 User-agent: Google-CloudVertexBot
 User-agent: Applebot-Extended
-User-agent: PerplexityBot
-User-agent: Perplexity-User
 User-agent: Bytespider
 User-agent: TikTokSpider
 User-agent: Amazonbot
@@ -34,7 +29,6 @@ User-agent: ImagesiftBot
 User-agent: Timpibot
 User-agent: AI2Bot
 User-agent: Ai2Bot-Dolma
-User-agent: DuckAssistBot
 User-agent: MistralAI-User
 User-agent: PanguBot
 User-agent: PetalBot
