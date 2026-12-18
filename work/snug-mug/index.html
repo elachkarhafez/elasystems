@@ -50,15 +50,16 @@ input,select,textarea{font:inherit;color:var(--ink);background:var(--panel);bord
 footer{color:var(--muted);padding:32px 0 56px;border-top:1px solid #ffffff14;font-size:14px}
 @media (prefers-reduced-motion:reduce){.card a{transition:none}.card a:hover{transform:none}}
 .crumbs{color:var(--muted);font-size:14px}.crumbs a{color:var(--muted)}
-.shots{display:grid;gap:18px;grid-template-columns:minmax(0,3fr) minmax(0,1fr);align-items:start}
-.shots img{display:block;width:100%;height:auto;border-radius:14px;background:var(--panel)}
-@media (max-width:700px){.shots{grid-template-columns:1fr 1fr}.shots .d{grid-column:1/-1}}
+.shots{display:grid;gap:clamp(18px,3vw,40px);grid-template-columns:minmax(0,3fr) minmax(0,1fr);align-items:center}
+
+@media (max-width:700px){.shots{grid-template-columns:1fr}.phwrap{width:62%;margin:0 auto}}
 .tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:0;list-style:none}
 .tags li{background:var(--panel);border-radius:999px;padding:5px 12px;font-size:14px;color:var(--muted)}
 ul.built{padding-left:20px;margin:0;display:grid;gap:8px;max-width:70ch}
 .more{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));list-style:none;padding:0;margin:0}
 .more a{display:block;background:var(--panel);border-radius:12px;padding:14px 16px;color:var(--ink);text-decoration:none}
 .more small{display:block;color:var(--muted)}</style>
+<link rel="stylesheet" href="/work/showcase.css">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "CreativeWork", "name": "The Snug Mug website", "url": "https://elasystems.com/work/snug-mug/", "about": "Coffee shop", "image": "https://elasystems.com/work/snug-mug-d-1600.webp", "creator": {"@type": "ProfessionalService", "name": "ElaSystems", "url": "https://elasystems.com/"}, "sameAs": "https://thesnugmugbyally.com"}</script>
 </head>
 <body>
@@ -71,12 +72,13 @@ ul.built{padding-left:20px;margin:0;display:grid;gap:8px;max-width:70ch}
   <a class="btn" href="https://thesnugmugbyally.com" target="_blank" rel="noopener">Visit the live site</a> <a class="ghost" href="/work/#start">Get a free preview of yours &rarr;</a>
 </header>
 
-<section aria-label="Screenshots">
+<section aria-label="Screenshots" class="stage">
   <div class="shots">
-    <img class="d" src="/work/snug-mug-d-1600.webp" alt="The Snug Mug website on a laptop" width="1600" height="1000">
-    <img src="/work/snug-mug-m-780.webp" alt="The Snug Mug website on a phone" width="780" height="1688" loading="lazy">
+    <div class="d laptop"><span class="url">thesnugmugbyally.com</span><div class="screen"><img style="view-transition-name:shot-snug-mug" src="/work/snug-mug-d-1600.webp" alt="The Snug Mug website on a laptop" width="1600" height="1000"></div></div>
+    <div class="phwrap"><div class="phone"><img src="/work/snug-mug-m-780.webp" alt="The Snug Mug website on a phone" width="780" height="1688" loading="lazy"></div></div>
   </div>
 </section>
+<div class="marquee" aria-hidden="true"><div><span>Cafe website</span><span>Online ordering</span><span>Storytelling</span><span>Garden City</span><span>Built by ElaSystems</span><span>Cafe website</span><span>Online ordering</span><span>Storytelling</span><span>Garden City</span><span>Built by ElaSystems</span><span>Cafe website</span><span>Online ordering</span><span>Storytelling</span><span>Garden City</span><span>Built by ElaSystems</span><span>Cafe website</span><span>Online ordering</span><span>Storytelling</span><span>Garden City</span><span>Built by ElaSystems</span></div></div>
 
 <section aria-labelledby="need-h">
   <h2 id="need-h">What they needed</h2>
@@ -97,5 +99,6 @@ ul.built{padding-left:20px;margin:0;display:grid;gap:8px;max-width:70ch}
 </section>
 </div>
 <footer><div class="wrap">ElaSystems · Web design, apps and menu boards in Dearborn &amp; Metro Detroit · <a href="mailto:elasystemdesign@gmail.com">elasystemdesign@gmail.com</a></div></footer>
+<script src="/work/showcase.js" defer></script>
 </body>
 </html>
